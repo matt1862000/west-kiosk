@@ -18,18 +18,22 @@ Open the URL Vite prints (usually `http://localhost:5173`).
 
 ## Host on GitHub Pages (no Mac left on)
 
-Push to GitHub; Actions builds and publishes the site automatically.
+Live site: **https://matt1862000.github.io/west-kiosk/**
 
-1. Open the repo on GitHub → **Settings → Pages**
-2. Under **Build and deployment**, set **Source** to **GitHub Actions**
-3. After the first green `Deploy GitHub Pages` run, the site is at:
-   `https://<your-github-user>.github.io/west-kiosk/`
+Repo: https://github.com/matt1862000/west-kiosk
 
-**iPad kiosk:** open that URL → Share → Add to Home Screen → turn on Guided Access.
+**iPad kiosk:** open that URL → Share → Add to Home Screen → Guided Access.
 
-To publish updates: change content, commit, push to `main`. Wait for Actions to finish, then refresh the iPad.
+To publish updates:
 
-> Free GitHub Pages sites are **public** on the internet. Fine for a general ward info board; do not put confidential patient data in the content.
+```bash
+cd west-kiosk
+npm run deploy
+```
+
+That builds `dist/` and pushes it to the `gh-pages` branch. Wait a minute, then refresh the iPad.
+
+> The site is **public** on the internet. Fine for a general ward info board; do not put confidential patient data in the content.
 
 ## Build for a local ward PC
 
