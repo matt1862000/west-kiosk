@@ -1,0 +1,3787 @@
+{
+  "1": {
+    "id": 1,
+    "paras": [
+      "Welcome to the",
+      "DECISIONS UNIT",
+      "Ward",
+      "Electronic",
+      "Service-User",
+      "Terminal",
+      "MAIN MENU",
+      "Version: December 2025"
+    ],
+    "actions": [
+      {
+        "label": "MAIN MENU",
+        "toSlide": 2,
+        "rid": "rId5"
+      }
+    ]
+  },
+  "2": {
+    "id": 2,
+    "paras": [
+      "Welcome to the Ward Electronic Service-User Terminal.",
+      "This programme was designed with the service user in mind, allowing easier and instant access to information.",
+      "Please use the buttons to the left to view the information provided.",
+      "Alex Mckeen",
+      "W.E.S.T",
+      "Developer",
+      "Home Screen",
+      "Medications",
+      "Ward",
+      "Information",
+      "Other",
+      "Services",
+      "Credits",
+      "Introduction"
+    ],
+    "actions": [
+      {
+        "label": "Home Screen",
+        "toSlide": 1,
+        "rid": "rId4"
+      },
+      {
+        "label": "Medications",
+        "toSlide": 50,
+        "rid": "rId5"
+      },
+      {
+        "label": "Ward Information",
+        "toSlide": 3,
+        "rid": "rId6"
+      },
+      {
+        "label": "Other Services",
+        "toSlide": 58,
+        "rid": "rId7"
+      },
+      {
+        "label": "Credits",
+        "toSlide": 77,
+        "rid": "rId8"
+      }
+    ]
+  },
+  "3": {
+    "id": 3,
+    "paras": [
+      "The unit is open 24 hours a day, 7 days a week and is located within the Crisis Hub at the Longley Centre.",
+      "The DU caters for short stays, ideally between 12 to 48 hours.",
+      "Home Screen",
+      "Your Care",
+      "Unit",
+      "Environment",
+      "Unit Staff",
+      "The Mental Health Decisions Unit is a small unit for a maximum of 10 service users.",
+      "Welcome"
+    ],
+    "actions": [
+      {
+        "label": "Home Screen",
+        "toSlide": 1,
+        "rid": "rId6"
+      },
+      {
+        "label": "Your Care",
+        "toSlide": 4,
+        "rid": "rId7"
+      },
+      {
+        "label": "Unit Environment",
+        "toSlide": 18,
+        "rid": "rId8"
+      },
+      {
+        "label": "Unit Staff",
+        "toSlide": 32,
+        "rid": "rId9"
+      }
+    ]
+  },
+  "4": {
+    "id": 4,
+    "paras": [
+      "Unit",
+      "Team",
+      "Please select an option.",
+      "The staff on the unit work in a multi-disciplinary team. This means they work with Nurses, Doctors, Support Workers, Community Mental Health Nurses, Pharmacists and others who may be involved in your care.",
+      "Admission",
+      "Process",
+      "Discharge",
+      "Process",
+      "Confidentiality",
+      "Home Screen",
+      "Welcome To",
+      "The DU",
+      "DU\u2019s",
+      "Address",
+      "Unit",
+      "Environment",
+      "Unit Staff",
+      "Your Care",
+      "PROMs"
+    ],
+    "actions": [
+      {
+        "label": "Unit Team",
+        "toSlide": 7,
+        "rid": "rId4"
+      },
+      {
+        "label": "Admission Process",
+        "toSlide": 5,
+        "rid": "rId5"
+      },
+      {
+        "label": "Discharge Process",
+        "toSlide": 9,
+        "rid": "rId6"
+      },
+      {
+        "label": "Confidentiality",
+        "toSlide": 8,
+        "rid": "rId7"
+      },
+      {
+        "label": "Home Screen",
+        "toSlide": 1,
+        "rid": "rId8"
+      },
+      {
+        "label": "Welcome To The DU",
+        "toSlide": 3,
+        "rid": "rId9"
+      },
+      {
+        "label": "DU\u2019s Address",
+        "toSlide": 10,
+        "rid": "rId10"
+      },
+      {
+        "label": "Unit Environment",
+        "toSlide": 18,
+        "rid": "rId11"
+      },
+      {
+        "label": "Unit Staff",
+        "toSlide": 32,
+        "rid": "rId12"
+      },
+      {
+        "label": "PROMs",
+        "toSlide": 12,
+        "rid": "rId13"
+      }
+    ]
+  },
+  "5": {
+    "id": 5,
+    "paras": [
+      "Hello and welcome to the Decisions Unit (DU). The purpose of your stay will be to provide a safe and comfortable environment so that your mental health needs can be assessed during crisis.",
+      "The team will work together to help you achieve a supportive resolution to your mental health crisis and aim to make your experience as supportive and therapeutic as possible given the circumstances.",
+      "You are free to come and go from the unit during your stay, please inform a member of the nursing team where you are going and the time of your return",
+      "Your Care",
+      "Unit",
+      "Environment",
+      "Unit Staff",
+      "Welcome To",
+      "The DU",
+      "Home Screen",
+      "PAGE 1 OF 2",
+      "Next"
+    ],
+    "actions": [
+      {
+        "label": "Your Care",
+        "toSlide": 4,
+        "rid": "rId9"
+      },
+      {
+        "label": "Unit Environment",
+        "toSlide": 18,
+        "rid": "rId10"
+      },
+      {
+        "label": "Unit Staff",
+        "toSlide": 32,
+        "rid": "rId11"
+      },
+      {
+        "label": "Welcome To The DU",
+        "toSlide": 3,
+        "rid": "rId12"
+      },
+      {
+        "label": "Home Screen",
+        "toSlide": 1,
+        "rid": "rId13"
+      },
+      {
+        "label": "Next",
+        "toSlide": 6,
+        "rid": "rId14"
+      }
+    ]
+  },
+  "6": {
+    "id": 6,
+    "paras": [
+      "What is available to me during my stay?",
+      "Further assessment of your mental health needs.",
+      "Where appropriate, a medical review, administration or recommencement of medication.",
+      "One to one time with the members of the team.",
+      "Assessment of your physical health.",
+      "Referral to other mental health services for continued support and care (as required).",
+      "Support with planning for future care and risks.",
+      "Signposting to relevant community services (as required).",
+      "Communication with other services/carers that involved in your ongoing care, both mental health and physical health.",
+      "Your Care",
+      "Unit",
+      "Environment",
+      "Unit Staff",
+      "Welcome To",
+      "The DU",
+      "Home Screen",
+      "PAGE 2 OF 2",
+      "Previous",
+      "Admission Process continued"
+    ],
+    "actions": [
+      {
+        "label": "Your Care",
+        "toSlide": 4,
+        "rid": "rId4"
+      },
+      {
+        "label": "Unit Environment",
+        "toSlide": 18,
+        "rid": "rId5"
+      },
+      {
+        "label": "Unit Staff",
+        "toSlide": 32,
+        "rid": "rId6"
+      },
+      {
+        "label": "Welcome To The DU",
+        "toSlide": 3,
+        "rid": "rId7"
+      },
+      {
+        "label": "Home Screen",
+        "toSlide": 1,
+        "rid": "rId8"
+      },
+      {
+        "label": "Previous",
+        "toSlide": 5,
+        "rid": "rId9"
+      }
+    ]
+  },
+  "7": {
+    "id": 7,
+    "paras": [
+      "On a shiftly basis, there will be a small team on duty consisting of a Nurse and a Support Worker (as a minimum).",
+      "There is also access to medical support/input where required.",
+      "You can view the team working on the Decisions Unit by selecting the Unit Staff button, to the left.",
+      "Home Screen",
+      "Your Care",
+      "Unit",
+      "Environment",
+      "Unit Staff",
+      "Welcome To",
+      "The DU",
+      "Unit Team"
+    ],
+    "actions": [
+      {
+        "label": "Home Screen",
+        "toSlide": 1,
+        "rid": "rId4"
+      },
+      {
+        "label": "Your Care",
+        "toSlide": 4,
+        "rid": "rId5"
+      },
+      {
+        "label": "Unit Environment",
+        "toSlide": 18,
+        "rid": "rId6"
+      },
+      {
+        "label": "Unit Staff",
+        "toSlide": 32,
+        "rid": "rId7"
+      },
+      {
+        "label": "Welcome To The DU",
+        "toSlide": 3,
+        "rid": "rId8"
+      }
+    ]
+  },
+  "8": {
+    "id": 8,
+    "paras": [
+      "Any information given to us is kept in strictest confidence by the care team and is not routinely divulged without the patient\u2019s express permission.",
+      "If we have been asked not to share information we will try and explain this as sensitively as possible. If you are unhappy that confidential information is being withheld, please talk to your one of the nursing team or Unit Manager.",
+      "CONFIDENTIAL INFORMATION IS ONLY EVER RELEASED WITHOUT THE PATIENT\u2019S PERMISSION IF THE MULTI-DISCIPLIANRY TEAM CONSIDER THAT WITHHOLDING INFORMATION FROM YOU PLACES YOU AT RISK.",
+      "Home Screen",
+      "Your Care",
+      "Unit",
+      "Environment",
+      "Unit Staff",
+      "Welcome To",
+      "The DU",
+      "Confidentiality"
+    ],
+    "actions": [
+      {
+        "label": "Home Screen",
+        "toSlide": 1,
+        "rid": "rId4"
+      },
+      {
+        "label": "Your Care",
+        "toSlide": 4,
+        "rid": "rId5"
+      },
+      {
+        "label": "Unit Environment",
+        "toSlide": 18,
+        "rid": "rId6"
+      },
+      {
+        "label": "Unit Staff",
+        "toSlide": 32,
+        "rid": "rId7"
+      },
+      {
+        "label": "Welcome To The DU",
+        "toSlide": 3,
+        "rid": "rId8"
+      }
+    ]
+  },
+  "9": {
+    "id": 9,
+    "paras": [
+      "Discharge packages from the Decisions Unit, will differ for each Service User, on discharge you will receive the following:",
+      "An Outcome form, so you are aware of your follow up plan and any further support on discharge.",
+      "If anything has been kept in the Decisions Unit safe, all belongings will be returned to you.",
+      "Any medications you brought to the Decisions Unit will be returned to you on discharge.",
+      "A copy of your Outcome form will be forwarded on to your registered G.P.",
+      "Home Screen",
+      "Your Care",
+      "Unit",
+      "Environment",
+      "Unit Staff",
+      "Welcome To",
+      "The DU",
+      "Discharge Process"
+    ],
+    "actions": [
+      {
+        "label": "Home Screen",
+        "toSlide": 1,
+        "rid": "rId4"
+      },
+      {
+        "label": "Your Care",
+        "toSlide": 4,
+        "rid": "rId5"
+      },
+      {
+        "label": "Unit Environment",
+        "toSlide": 18,
+        "rid": "rId6"
+      },
+      {
+        "label": "Unit Staff",
+        "toSlide": 32,
+        "rid": "rId7"
+      },
+      {
+        "label": "Welcome To The DU",
+        "toSlide": 3,
+        "rid": "rId8"
+      }
+    ]
+  },
+  "10": {
+    "id": 10,
+    "paras": [
+      "The Decisions Unit",
+      "The Longley Centre",
+      "Northern General Hospital",
+      "Norwood Grange Drive",
+      "Sheffield",
+      "S5 7JT",
+      "Tel: 0114 271 8840",
+      "Home Screen",
+      "Next",
+      "PAGE 1 OF 2",
+      "Your Care",
+      "Unit",
+      "Environment",
+      "Unit Staff",
+      "Welcome To",
+      "The DU",
+      "Decision Unit Address"
+    ],
+    "actions": [
+      {
+        "label": "Home Screen",
+        "toSlide": 1,
+        "rid": "rId4"
+      },
+      {
+        "label": "Next",
+        "toSlide": 11,
+        "rid": "rId5"
+      },
+      {
+        "label": "Your Care",
+        "toSlide": 4,
+        "rid": "rId6"
+      },
+      {
+        "label": "Unit Environment",
+        "toSlide": 18,
+        "rid": "rId7"
+      },
+      {
+        "label": "Unit Staff",
+        "toSlide": 32,
+        "rid": "rId8"
+      },
+      {
+        "label": "Welcome To The DU",
+        "toSlide": 3,
+        "rid": "rId9"
+      }
+    ]
+  },
+  "11": {
+    "id": 11,
+    "paras": [
+      "If you\u2019re travelling by public transport, there are multiple buses that travel to the Herries Road entrance at the Northern General hospital.",
+      "These buses include",
+      "Number 20",
+      "Number 32",
+      "Number 97",
+      "Number 98",
+      "Please check Travel South Yorkshire\u2019s",
+      "website for timetables.",
+      "www.travelsouthyorkshire.com",
+      "Home Screen",
+      "Previous",
+      "PAGE 2 OF 2",
+      "Your Care",
+      "Unit",
+      "Environment",
+      "Unit Staff",
+      "Welcome To",
+      "The DU",
+      "Decision Unit Address continued"
+    ],
+    "actions": [
+      {
+        "label": "Home Screen",
+        "toSlide": 1,
+        "rid": "rId6"
+      },
+      {
+        "label": "Previous",
+        "toSlide": 10,
+        "rid": "rId7"
+      },
+      {
+        "label": "Your Care",
+        "toSlide": 4,
+        "rid": "rId8"
+      },
+      {
+        "label": "Unit Environment",
+        "toSlide": 18,
+        "rid": "rId9"
+      },
+      {
+        "label": "Unit Staff",
+        "toSlide": 32,
+        "rid": "rId10"
+      },
+      {
+        "label": "Welcome To The DU",
+        "toSlide": 3,
+        "rid": "rId11"
+      }
+    ]
+  },
+  "12": {
+    "id": 12,
+    "paras": [
+      "Home Screen",
+      "Your Care",
+      "Unit",
+      "Environment",
+      "Unit Staff",
+      "Welcome To",
+      "The DU",
+      "Service User Feedback",
+      "Help us improve the Decisions Unit!",
+      "We\u2019re keen to hear about your experience with us. Your",
+      "Feedback helps us demonstrate how great we\u2019re doing",
+      "And identify areas for improvement.",
+      "Please take a moment to fill out the Trust\u2019s Friends &",
+      "Family Feedback form. It\u2019s quick, easy, and makes a big",
+      "Difference!",
+      "Scan the QR code using your smartphone."
+    ],
+    "actions": [
+      {
+        "label": "Home Screen",
+        "toSlide": 1,
+        "rid": "rId4"
+      },
+      {
+        "label": "Your Care",
+        "toSlide": 4,
+        "rid": "rId5"
+      },
+      {
+        "label": "Unit Environment",
+        "toSlide": 18,
+        "rid": "rId6"
+      },
+      {
+        "label": "Unit Staff",
+        "toSlide": 32,
+        "rid": "rId7"
+      },
+      {
+        "label": "Welcome To The DU",
+        "toSlide": 3,
+        "rid": "rId8"
+      }
+    ]
+  },
+  "13": {
+    "id": 13,
+    "paras": [
+      "Patient Reported Outcome Measures (PROMs) was made routine across much of the NHS in Spring 2024.",
+      "PROMs are tools that include a set of questions and",
+      "rating scales used to explore what is important to you.",
+      "There are three short PROMs you and your worker",
+      "will be using:",
+      "ReQol",
+      "DIALOG",
+      "Goals-based",
+      "Your Care",
+      "Unit",
+      "Environment",
+      "Unit Staff",
+      "Welcome To",
+      "The DU",
+      "Home Screen",
+      "PAGE 1 OF 5",
+      "Next"
+    ],
+    "actions": [
+      {
+        "label": "Your Care",
+        "toSlide": 4,
+        "rid": "rId9"
+      },
+      {
+        "label": "Unit Environment",
+        "toSlide": 18,
+        "rid": "rId10"
+      },
+      {
+        "label": "Unit Staff",
+        "toSlide": 32,
+        "rid": "rId11"
+      },
+      {
+        "label": "Welcome To The DU",
+        "toSlide": 3,
+        "rid": "rId12"
+      },
+      {
+        "label": "Home Screen",
+        "toSlide": 1,
+        "rid": "rId13"
+      },
+      {
+        "label": "Next",
+        "toSlide": 14,
+        "rid": "rId14"
+      }
+    ]
+  },
+  "14": {
+    "id": 14,
+    "paras": [
+      "How",
+      "You may do a PROM by: Text, E-mail or Face to face with worker.",
+      "Who",
+      "Your data. Your answers. Your team with you.",
+      "When",
+      "When something changes. Routinely, not every session.",
+      "What",
+      "They are not thresholds to determine discharge. They are not an assessment.",
+      "Your Care",
+      "Unit",
+      "Environment",
+      "Unit Staff",
+      "Welcome To",
+      "The DU",
+      "Home Screen",
+      "PAGE 2 OF 5",
+      "Next",
+      "Previous"
+    ],
+    "actions": [
+      {
+        "label": "Your Care",
+        "toSlide": 4,
+        "rid": "rId9"
+      },
+      {
+        "label": "Unit Environment",
+        "toSlide": 18,
+        "rid": "rId10"
+      },
+      {
+        "label": "Unit Staff",
+        "toSlide": 32,
+        "rid": "rId11"
+      },
+      {
+        "label": "Welcome To The DU",
+        "toSlide": 3,
+        "rid": "rId12"
+      },
+      {
+        "label": "Home Screen",
+        "toSlide": 1,
+        "rid": "rId13"
+      },
+      {
+        "label": "Next",
+        "toSlide": 15,
+        "rid": "rId14"
+      },
+      {
+        "label": "Previous",
+        "toSlide": 13,
+        "rid": "rId15"
+      }
+    ]
+  },
+  "15": {
+    "id": 15,
+    "paras": [
+      "Recovering Quality Of Life (REQOL) is about",
+      "Thoughts",
+      "Feelings",
+      "Activities over the last week",
+      "10 questions",
+      "Five boxes for how often you felt something:",
+      "None of the time, occasionally, sometimes, often or most of the time",
+      "Example questions:",
+      "I found it difficult to get started with everyday tasks",
+      "I felt able to trust others",
+      "Your Care",
+      "Unit",
+      "Environment",
+      "Unit Staff",
+      "Welcome To",
+      "The DU",
+      "Home Screen",
+      "PAGE 3 OF 5",
+      "Next",
+      "Previous"
+    ],
+    "actions": [
+      {
+        "label": "Your Care",
+        "toSlide": 4,
+        "rid": "rId9"
+      },
+      {
+        "label": "Unit Environment",
+        "toSlide": 18,
+        "rid": "rId10"
+      },
+      {
+        "label": "Unit Staff",
+        "toSlide": 32,
+        "rid": "rId11"
+      },
+      {
+        "label": "Welcome To The DU",
+        "toSlide": 3,
+        "rid": "rId12"
+      },
+      {
+        "label": "Home Screen",
+        "toSlide": 1,
+        "rid": "rId13"
+      },
+      {
+        "label": "Next",
+        "toSlide": 16,
+        "rid": "rId14"
+      },
+      {
+        "label": "Previous",
+        "toSlide": 14,
+        "rid": "rId15"
+      }
+    ]
+  },
+  "16": {
+    "id": 16,
+    "paras": [
+      "DIALOG",
+      "Example questions (from the pictures):",
+      "How satisfied are you with your personal safety?",
+      "How satisfied are you with your mental health?",
+      "Your Care",
+      "Unit",
+      "Environment",
+      "Unit Staff",
+      "Welcome To",
+      "The DU",
+      "Home Screen",
+      "PAGE 4 OF 5",
+      "Next",
+      "Previous"
+    ],
+    "actions": [
+      {
+        "label": "Your Care",
+        "toSlide": 4,
+        "rid": "rId9"
+      },
+      {
+        "label": "Unit Environment",
+        "toSlide": 18,
+        "rid": "rId10"
+      },
+      {
+        "label": "Unit Staff",
+        "toSlide": 32,
+        "rid": "rId11"
+      },
+      {
+        "label": "Welcome To The DU",
+        "toSlide": 3,
+        "rid": "rId12"
+      },
+      {
+        "label": "Home Screen",
+        "toSlide": 1,
+        "rid": "rId13"
+      },
+      {
+        "label": "Next",
+        "toSlide": 17,
+        "rid": "rId14"
+      },
+      {
+        "label": "Previous",
+        "toSlide": 15,
+        "rid": "rId16"
+      }
+    ]
+  },
+  "17": {
+    "id": 17,
+    "paras": [
+      "Goals-based outcome measures that are surprisingly meaningful.",
+      "Means something to you",
+      "Realistic",
+      "Achievable",
+      "Up to three goals \u2013 can be one",
+      "Your Care",
+      "Unit",
+      "Environment",
+      "Unit Staff",
+      "Welcome To",
+      "The DU",
+      "Home Screen",
+      "PAGE 5 OF 5",
+      "Walking round the block",
+      "Going to the Cinema",
+      "Putting the bins out",
+      "Previous"
+    ],
+    "actions": [
+      {
+        "label": "Your Care",
+        "toSlide": 4,
+        "rid": "rId9"
+      },
+      {
+        "label": "Unit Environment",
+        "toSlide": 18,
+        "rid": "rId10"
+      },
+      {
+        "label": "Unit Staff",
+        "toSlide": 32,
+        "rid": "rId11"
+      },
+      {
+        "label": "Welcome To The DU",
+        "toSlide": 3,
+        "rid": "rId12"
+      },
+      {
+        "label": "Home Screen",
+        "toSlide": 1,
+        "rid": "rId13"
+      },
+      {
+        "label": "Previous",
+        "toSlide": 16,
+        "rid": "rId17"
+      }
+    ]
+  },
+  "18": {
+    "id": 18,
+    "paras": [
+      "Connecting to",
+      "Our Wi-Fi",
+      "Smoke-Free",
+      "Visiting Times",
+      "Please select an option.",
+      "Fire Procedure",
+      "Personal",
+      "Conduct",
+      "Privacy &",
+      "Dignity",
+      "Prohibited",
+      "Items",
+      "Home Screen",
+      "Your Care",
+      "Unit Staff",
+      "Welcome To",
+      "The DU",
+      "Money &",
+      "Belongings",
+      "Unit Environment",
+      "CCTV",
+      "Monitoring"
+    ],
+    "actions": [
+      {
+        "label": "Connecting to Our Wi-Fi",
+        "toSlide": 22,
+        "rid": "rId5"
+      },
+      {
+        "label": "Smoke-Free",
+        "toSlide": 28,
+        "rid": "rId6"
+      },
+      {
+        "label": "Visiting Times",
+        "toSlide": 24,
+        "rid": "rId7"
+      },
+      {
+        "label": "Fire Procedure",
+        "toSlide": 25,
+        "rid": "rId8"
+      },
+      {
+        "label": "Personal Conduct",
+        "toSlide": 26,
+        "rid": "rId9"
+      },
+      {
+        "label": "Privacy & Dignity",
+        "toSlide": 27,
+        "rid": "rId10"
+      },
+      {
+        "label": "Prohibited Items",
+        "toSlide": 30,
+        "rid": "rId11"
+      },
+      {
+        "label": "Home Screen",
+        "toSlide": 1,
+        "rid": "rId12"
+      },
+      {
+        "label": "Your Care",
+        "toSlide": 4,
+        "rid": "rId13"
+      },
+      {
+        "label": "Unit Staff",
+        "toSlide": 32,
+        "rid": "rId14"
+      },
+      {
+        "label": "Welcome To The DU",
+        "toSlide": 3,
+        "rid": "rId15"
+      },
+      {
+        "label": "Money & Belongings",
+        "toSlide": 31,
+        "rid": "rId16"
+      },
+      {
+        "label": "CCTV Monitoring",
+        "toSlide": 23,
+        "rid": "rId17"
+      }
+    ]
+  },
+  "19": {
+    "id": 19,
+    "paras": [
+      "The Decisions Unit has basic facilities to support people who need to stay overnight. The Decisions Unit has pull out couches instead of beds for those that may need to stay overnight.",
+      "There are two separate same sex lounges where people are allocated a couch on admission to the unit.",
+      "There are separate same sex bathrooms, which have a shower and toilet. Toiletries are available on request to support you to maintain your independence.",
+      "There is a self-service kitchen area which is stocked with snacks and light meals.",
+      "Home Screen",
+      "Next",
+      "Your Care",
+      "Unit",
+      "Environment",
+      "Unit Staff",
+      "Welcome To",
+      "The DU",
+      "PAGE 1 OF 3",
+      "Facilities"
+    ],
+    "actions": [
+      {
+        "label": "Home Screen",
+        "toSlide": 1,
+        "rid": "rId4"
+      },
+      {
+        "label": "Next",
+        "toSlide": 20,
+        "rid": "rId5"
+      },
+      {
+        "label": "Your Care",
+        "toSlide": 4,
+        "rid": "rId6"
+      },
+      {
+        "label": "Unit Environment",
+        "toSlide": 18,
+        "rid": "rId7"
+      },
+      {
+        "label": "Unit Staff",
+        "toSlide": 32,
+        "rid": "rId8"
+      },
+      {
+        "label": "Welcome To The DU",
+        "toSlide": 3,
+        "rid": "rId9"
+      }
+    ]
+  },
+  "20": {
+    "id": 20,
+    "paras": [
+      "Home Screen",
+      "Next",
+      "Your Care",
+      "Unit",
+      "Environment",
+      "Unit Staff",
+      "Welcome To",
+      "The DU",
+      "Previous",
+      "PAGE 2 OF 3",
+      "Lounges"
+    ],
+    "actions": [
+      {
+        "label": "Home Screen",
+        "toSlide": 1,
+        "rid": "rId4"
+      },
+      {
+        "label": "Next",
+        "toSlide": 21,
+        "rid": "rId5"
+      },
+      {
+        "label": "Your Care",
+        "toSlide": 4,
+        "rid": "rId6"
+      },
+      {
+        "label": "Unit Environment",
+        "toSlide": 18,
+        "rid": "rId7"
+      },
+      {
+        "label": "Unit Staff",
+        "toSlide": 32,
+        "rid": "rId8"
+      },
+      {
+        "label": "Welcome To The DU",
+        "toSlide": 3,
+        "rid": "rId9"
+      },
+      {
+        "label": "Previous",
+        "toSlide": 19,
+        "rid": "rId10"
+      }
+    ]
+  },
+  "21": {
+    "id": 21,
+    "paras": [
+      "Home Screen",
+      "Your Care",
+      "Unit",
+      "Environment",
+      "Unit Staff",
+      "Welcome To",
+      "The DU",
+      "Previous",
+      "PAGE 3 OF 3",
+      "Dining Room"
+    ],
+    "actions": [
+      {
+        "label": "Home Screen",
+        "toSlide": 1,
+        "rid": "rId4"
+      },
+      {
+        "label": "Your Care",
+        "toSlide": 4,
+        "rid": "rId5"
+      },
+      {
+        "label": "Unit Environment",
+        "toSlide": 18,
+        "rid": "rId6"
+      },
+      {
+        "label": "Unit Staff",
+        "toSlide": 32,
+        "rid": "rId7"
+      },
+      {
+        "label": "Welcome To The DU",
+        "toSlide": 3,
+        "rid": "rId8"
+      },
+      {
+        "label": "Previous",
+        "toSlide": 20,
+        "rid": "rId9"
+      }
+    ]
+  },
+  "22": {
+    "id": 22,
+    "paras": [
+      "Step one",
+      "Select SHSC-Public from the available networks on your",
+      "Device.",
+      "Step two",
+      "Enter your details, read and accept the terms of use and",
+      "select \u2018Register\u2019.",
+      "Step three",
+      "You are now connected to the public Wi-Fi!",
+      "Home Screen",
+      "Your Care",
+      "Unit",
+      "Environment",
+      "Unit Staff",
+      "Welcome To",
+      "The DU",
+      "Connecting to our Wi-Fi"
+    ],
+    "actions": [
+      {
+        "label": "Home Screen",
+        "toSlide": 1,
+        "rid": "rId4"
+      },
+      {
+        "label": "Your Care",
+        "toSlide": 4,
+        "rid": "rId5"
+      },
+      {
+        "label": "Unit Environment",
+        "toSlide": 18,
+        "rid": "rId6"
+      },
+      {
+        "label": "Unit Staff",
+        "toSlide": 32,
+        "rid": "rId7"
+      },
+      {
+        "label": "Welcome To The DU",
+        "toSlide": 3,
+        "rid": "rId8"
+      }
+    ]
+  },
+  "23": {
+    "id": 23,
+    "paras": [
+      "CCTV is fitted throughout the unit, by entering the unit you are consenting to be monitored on the live feed CCTV cameras.",
+      "The camera\u2019s do not record and simply allow",
+      "further observation.",
+      "Home Screen",
+      "Your Care",
+      "Unit",
+      "Environment",
+      "Unit Staff",
+      "Welcome To",
+      "The DU",
+      "CCTV Monitoring"
+    ],
+    "actions": [
+      {
+        "label": "Home Screen",
+        "toSlide": 1,
+        "rid": "rId4"
+      },
+      {
+        "label": "Your Care",
+        "toSlide": 4,
+        "rid": "rId5"
+      },
+      {
+        "label": "Unit Environment",
+        "toSlide": 18,
+        "rid": "rId6"
+      },
+      {
+        "label": "Unit Staff",
+        "toSlide": 32,
+        "rid": "rId7"
+      },
+      {
+        "label": "Welcome To The DU",
+        "toSlide": 3,
+        "rid": "rId8"
+      }
+    ]
+  },
+  "24": {
+    "id": 24,
+    "paras": [
+      "Visits from family or friends are very important. Often, they may be the only link the patient has with the outside world.",
+      "Visitors can come to the DU between 8am and 8pm.",
+      "Space is limited, but if you feel you need more privacy for your visit please talk to a member of the nursing staff who will help if they can.",
+      "Children are welcome but remain the responsibility of the adult who brings them onto the unit. Please inform the nurse in charge if children are planning to attend the unit.",
+      "Home Screen",
+      "Your Care",
+      "Unit",
+      "Environment",
+      "Unit Staff",
+      "Welcome To",
+      "The DU",
+      "Visiting Times"
+    ],
+    "actions": [
+      {
+        "label": "Home Screen",
+        "toSlide": 1,
+        "rid": "rId4"
+      },
+      {
+        "label": "Your Care",
+        "toSlide": 4,
+        "rid": "rId5"
+      },
+      {
+        "label": "Unit Environment",
+        "toSlide": 18,
+        "rid": "rId6"
+      },
+      {
+        "label": "Unit Staff",
+        "toSlide": 32,
+        "rid": "rId7"
+      },
+      {
+        "label": "Welcome To The DU",
+        "toSlide": 3,
+        "rid": "rId8"
+      }
+    ]
+  },
+  "25": {
+    "id": 25,
+    "paras": [
+      "A continuous ring means fire on the Decisions Unit.",
+      "In the event of the alarm sounding on the DU, please follow instructions from the Nurse-In-Charge.",
+      "If you should find a fire or smell burning, tell a member of staff immediately and/or raise the alarm.",
+      "THE FIRE ALARM IS TESTED EVERY THURSDAY MORNING",
+      "Home Screen",
+      "Your Care",
+      "Unit",
+      "Environment",
+      "Unit Staff",
+      "Welcome To",
+      "The DU",
+      "Fire Procedure"
+    ],
+    "actions": [
+      {
+        "label": "Home Screen",
+        "toSlide": 1,
+        "rid": "rId4"
+      },
+      {
+        "label": "Your Care",
+        "toSlide": 4,
+        "rid": "rId5"
+      },
+      {
+        "label": "Unit Environment",
+        "toSlide": 18,
+        "rid": "rId6"
+      },
+      {
+        "label": "Unit Staff",
+        "toSlide": 32,
+        "rid": "rId7"
+      },
+      {
+        "label": "Welcome To The DU",
+        "toSlide": 3,
+        "rid": "rId8"
+      }
+    ]
+  },
+  "26": {
+    "id": 26,
+    "paras": [
+      "We cannot support any violence or aggression towards staff, other service users, visitors or relatives and such behaviours will jeopardise your stay or future stays within the unit.",
+      "Home Screen",
+      "Your Care",
+      "Unit",
+      "Environment",
+      "Unit Staff",
+      "Welcome To",
+      "The DU",
+      "We have a mutual expectation that we will work together during your stay so that we can ensure that your time within the unit is beneficial, supportive and safe.",
+      "Personal Conduct"
+    ],
+    "actions": [
+      {
+        "label": "Home Screen",
+        "toSlide": 1,
+        "rid": "rId4"
+      },
+      {
+        "label": "Your Care",
+        "toSlide": 4,
+        "rid": "rId5"
+      },
+      {
+        "label": "Unit Environment",
+        "toSlide": 18,
+        "rid": "rId6"
+      },
+      {
+        "label": "Unit Staff",
+        "toSlide": 32,
+        "rid": "rId7"
+      },
+      {
+        "label": "Welcome To The DU",
+        "toSlide": 3,
+        "rid": "rId8"
+      }
+    ]
+  },
+  "27": {
+    "id": 27,
+    "paras": [
+      "It is very important to us that you feel that your privacy and dignity are maintained while you are in hospital.",
+      "If you feel that something is affecting your dignity or that we are not maintaining your privacy, please bring this to the attention of any member of staff as soon as you can.",
+      "Service Users are able to use their mobile phones during their stay on the Decisions Unit. However, we ask that those phone with cameras, that Service Users do not take pictures, film or record other Service Users on the unit or staff.",
+      "Home Screen",
+      "Your Care",
+      "Unit",
+      "Environment",
+      "Unit Staff",
+      "Welcome To",
+      "The DU",
+      "Privacy & Dignity"
+    ],
+    "actions": [
+      {
+        "label": "Home Screen",
+        "toSlide": 1,
+        "rid": "rId4"
+      },
+      {
+        "label": "Your Care",
+        "toSlide": 4,
+        "rid": "rId5"
+      },
+      {
+        "label": "Unit Environment",
+        "toSlide": 18,
+        "rid": "rId6"
+      },
+      {
+        "label": "Unit Staff",
+        "toSlide": 32,
+        "rid": "rId7"
+      },
+      {
+        "label": "Welcome To The DU",
+        "toSlide": 3,
+        "rid": "rId8"
+      }
+    ]
+  },
+  "28": {
+    "id": 28,
+    "paras": [
+      "Home Screen",
+      "PAGE 1 OF 2",
+      "Next",
+      "We are committed to providing a healthy and",
+      "safe environment for everyone .",
+      "No Smoking allowed within this building or grounds. Cigarettes, tobacco, lighters and matches are not permitted.",
+      "Your Care",
+      "Unit",
+      "Environment",
+      "Unit Staff",
+      "Welcome To",
+      "The DU"
+    ],
+    "actions": [
+      {
+        "label": "Home Screen",
+        "toSlide": 1,
+        "rid": "rId4"
+      },
+      {
+        "label": "Next",
+        "toSlide": 29,
+        "rid": "rId6"
+      },
+      {
+        "label": "Your Care",
+        "toSlide": 4,
+        "rid": "rId7"
+      },
+      {
+        "label": "Unit Environment",
+        "toSlide": 18,
+        "rid": "rId8"
+      },
+      {
+        "label": "Unit Staff",
+        "toSlide": 32,
+        "rid": "rId9"
+      },
+      {
+        "label": "Welcome To The DU",
+        "toSlide": 3,
+        "rid": "rId10"
+      }
+    ]
+  },
+  "29": {
+    "id": 29,
+    "paras": [
+      "Sheffield Health & Social Care Foundation Trust operates a no smoking policy, and so smoking within the unit / building is not allowed.",
+      "Our job is to support and protect people\u2019s health and wellbeing.\u00a0To meet our duty of care as an NHS organisation and provide a safe, smoke free place for everyone.",
+      "Nicotine Replacement Therapy (NRT) will be available to help people manage not smoking while on Trust premises.\u00a0NRT includes E-burns, nicotine patches, inhalers, gum and lozenges that help take away the urge to smoke.",
+      "Home Screen",
+      "PAGE 2 OF 2",
+      "Previous",
+      "Your Care",
+      "Unit",
+      "Environment",
+      "Unit Staff",
+      "Welcome To",
+      "The DU",
+      "Smoke-Free Policy"
+    ],
+    "actions": [
+      {
+        "label": "Home Screen",
+        "toSlide": 1,
+        "rid": "rId4"
+      },
+      {
+        "label": "Previous",
+        "toSlide": 28,
+        "rid": "rId5"
+      },
+      {
+        "label": "Your Care",
+        "toSlide": 4,
+        "rid": "rId6"
+      },
+      {
+        "label": "Unit Environment",
+        "toSlide": 18,
+        "rid": "rId7"
+      },
+      {
+        "label": "Unit Staff",
+        "toSlide": 32,
+        "rid": "rId8"
+      },
+      {
+        "label": "Welcome To The DU",
+        "toSlide": 3,
+        "rid": "rId9"
+      }
+    ]
+  },
+  "30": {
+    "id": 30,
+    "paras": [
+      "Home Screen",
+      "Your Care",
+      "Unit",
+      "Environment",
+      "Unit Staff",
+      "Welcome To",
+      "The DU",
+      "To provide a safe place for patients, staff and visitors, the following items are not allowed on this unit:",
+      "Prohibited Items"
+    ],
+    "actions": [
+      {
+        "label": "Home Screen",
+        "toSlide": 1,
+        "rid": "rId3"
+      },
+      {
+        "label": "Your Care",
+        "toSlide": 4,
+        "rid": "rId4"
+      },
+      {
+        "label": "Unit Environment",
+        "toSlide": 18,
+        "rid": "rId5"
+      },
+      {
+        "label": "Unit Staff",
+        "toSlide": 32,
+        "rid": "rId6"
+      },
+      {
+        "label": "Welcome To The DU",
+        "toSlide": 3,
+        "rid": "rId7"
+      }
+    ]
+  },
+  "31": {
+    "id": 31,
+    "paras": [
+      "It isn\u2019t a good idea to bring large amounts of money and valuable items into hospital.",
+      "There are small lockers located in each of the lounges for you to use. However, small amounts of money and small items can be locked away in the ward safe.",
+      "Please remember to take home any items you have brought in with you.",
+      "Home Screen",
+      "Your Care",
+      "Unit",
+      "Environment",
+      "Unit Staff",
+      "Welcome To",
+      "The DU",
+      "Money & Belongings"
+    ],
+    "actions": [
+      {
+        "label": "Home Screen",
+        "toSlide": 1,
+        "rid": "rId4"
+      },
+      {
+        "label": "Your Care",
+        "toSlide": 4,
+        "rid": "rId5"
+      },
+      {
+        "label": "Unit Environment",
+        "toSlide": 18,
+        "rid": "rId6"
+      },
+      {
+        "label": "Unit Staff",
+        "toSlide": 32,
+        "rid": "rId7"
+      },
+      {
+        "label": "Welcome To The DU",
+        "toSlide": 3,
+        "rid": "rId8"
+      }
+    ]
+  },
+  "32": {
+    "id": 32,
+    "paras": [
+      "Management",
+      "Staff",
+      "Nurses",
+      "Support",
+      "Workers",
+      "Please select an option.",
+      "Team",
+      "Administrator",
+      "Students",
+      "Home Screen",
+      "Your Care",
+      "Unit",
+      "Environment",
+      "Welcome To",
+      "The DU",
+      "Unit Staff",
+      "Board of",
+      "Directors"
+    ],
+    "actions": [
+      {
+        "label": "Management",
+        "toSlide": 33,
+        "rid": "rId4"
+      },
+      {
+        "label": "Staff Nurses",
+        "toSlide": 34,
+        "rid": "rId5"
+      },
+      {
+        "label": "Support Workers",
+        "toSlide": 40,
+        "rid": "rId6"
+      },
+      {
+        "label": "Team Administrator",
+        "toSlide": 46,
+        "rid": "rId7"
+      },
+      {
+        "label": "Students",
+        "toSlide": 47,
+        "rid": "rId8"
+      },
+      {
+        "label": "Home Screen",
+        "toSlide": 1,
+        "rid": "rId9"
+      },
+      {
+        "label": "Your Care",
+        "toSlide": 4,
+        "rid": "rId10"
+      },
+      {
+        "label": "Unit Environment",
+        "toSlide": 18,
+        "rid": "rId11"
+      },
+      {
+        "label": "Welcome To The DU",
+        "toSlide": 3,
+        "rid": "rId12"
+      },
+      {
+        "label": "Board of Directors",
+        "toSlide": 48,
+        "rid": "rId13"
+      }
+    ]
+  },
+  "33": {
+    "id": 33,
+    "paras": [
+      "Tom Milner\t\t\t   Claire Butler",
+      "Unit                                                            Deputy",
+      "Manager                                                    Manager",
+      "Home Screen",
+      "Likes:",
+      "Football, Rugby, TV, Music",
+      "Favourite Film:",
+      "Harry Potter series",
+      "Favourite Book:",
+      "Left Hand of God",
+      "Your Care",
+      "Unit",
+      "Environment",
+      "Unit Staff",
+      "Welcome To",
+      "The DU",
+      "Hobbies/Interests:",
+      "Horses, Being at the stables, Eating out",
+      "Favourite Film:",
+      "Pretty Woman",
+      "Top Tip in Life:",
+      "Treat others how you wish to be treated",
+      "Management"
+    ],
+    "actions": [
+      {
+        "label": "Home Screen",
+        "toSlide": 1,
+        "rid": "rId4"
+      },
+      {
+        "label": "Your Care",
+        "toSlide": 4,
+        "rid": "rId5"
+      },
+      {
+        "label": "Unit Environment",
+        "toSlide": 18,
+        "rid": "rId6"
+      },
+      {
+        "label": "Unit Staff",
+        "toSlide": 32,
+        "rid": "rId7"
+      },
+      {
+        "label": "Welcome To The DU",
+        "toSlide": 3,
+        "rid": "rId8"
+      }
+    ]
+  },
+  "34": {
+    "id": 34,
+    "paras": [
+      "Home Screen",
+      "Next",
+      "PAGE 1 OF 6",
+      "Your Care",
+      "Unit",
+      "Environment",
+      "Unit Staff",
+      "Welcome To",
+      "The DU",
+      "Staff Nurses",
+      "Likes:",
+      "Books, Video games, Marvel movies",
+      "Dislikes:",
+      "Sprouts, Sports",
+      "Favourite Book:",
+      "All The Bright Places",
+      "Abigail\t\t\t\tStephenie",
+      "Christian\t\t\t  Glossop",
+      "Hobbies/Interests:",
+      "Walking, Spending time with freinds",
+      "Favourite Music:",
+      "RnB",
+      "Top Tip in Life:",
+      "Look for the good in every situation"
+    ],
+    "actions": [
+      {
+        "label": "Home Screen",
+        "toSlide": 1,
+        "rid": "rId3"
+      },
+      {
+        "label": "Next",
+        "toSlide": 35,
+        "rid": "rId4"
+      },
+      {
+        "label": "Your Care",
+        "toSlide": 4,
+        "rid": "rId6"
+      },
+      {
+        "label": "Unit Environment",
+        "toSlide": 18,
+        "rid": "rId7"
+      },
+      {
+        "label": "Unit Staff",
+        "toSlide": 32,
+        "rid": "rId8"
+      },
+      {
+        "label": "Welcome To The DU",
+        "toSlide": 3,
+        "rid": "rId9"
+      }
+    ]
+  },
+  "35": {
+    "id": 35,
+    "paras": [
+      "Home Screen",
+      "Next",
+      "PAGE 2 OF 6",
+      "Your Care",
+      "Unit",
+      "Environment",
+      "Unit Staff",
+      "Welcome To",
+      "The DU",
+      "Staff Nurses",
+      "Likes:",
+      "Time with family, Holidays",
+      "Dislikes:",
+      "Salad, Cats",
+      "Favourite Film:",
+      "Pretty Woman, Mamma Mia",
+      "Chloe\t\t\t\tLesley",
+      "Hattersley\t\t\t   Hopkin",
+      "Hobbies/Interests:",
+      "Listening to music, Making jewellery",
+      "Favourite Film:",
+      "Love Actually",
+      "Favourite Music:",
+      "1980\u2019s",
+      "Previous"
+    ],
+    "actions": [
+      {
+        "label": "Home Screen",
+        "toSlide": 1,
+        "rid": "rId3"
+      },
+      {
+        "label": "Next",
+        "toSlide": 36,
+        "rid": "rId4"
+      },
+      {
+        "label": "Your Care",
+        "toSlide": 4,
+        "rid": "rId6"
+      },
+      {
+        "label": "Unit Environment",
+        "toSlide": 18,
+        "rid": "rId7"
+      },
+      {
+        "label": "Unit Staff",
+        "toSlide": 32,
+        "rid": "rId8"
+      },
+      {
+        "label": "Welcome To The DU",
+        "toSlide": 3,
+        "rid": "rId9"
+      },
+      {
+        "label": "Previous",
+        "toSlide": 34,
+        "rid": "rId16"
+      }
+    ]
+  },
+  "36": {
+    "id": 36,
+    "paras": [
+      "Home Screen",
+      "Next",
+      "PAGE 3 OF 6",
+      "Your Care",
+      "Unit",
+      "Environment",
+      "Unit Staff",
+      "Welcome To",
+      "The DU",
+      "Previous",
+      "Staff Nurses continued",
+      "Likes:",
+      "Watching sports, Reading",
+      "Dislikes:",
+      "Cooking",
+      "Favourite TV Programme:",
+      "Documentaries",
+      "Milton\t\t\t    Stephen",
+      "Juma\t\t\t       Mbu",
+      "Likes:",
+      "Family time, Holidays, Good food",
+      "Dislikes:",
+      "Cold weather",
+      "Favourite Book:",
+      "Gospel"
+    ],
+    "actions": [
+      {
+        "label": "Home Screen",
+        "toSlide": 1,
+        "rid": "rId3"
+      },
+      {
+        "label": "Next",
+        "toSlide": 37,
+        "rid": "rId4"
+      },
+      {
+        "label": "Your Care",
+        "toSlide": 4,
+        "rid": "rId6"
+      },
+      {
+        "label": "Unit Environment",
+        "toSlide": 18,
+        "rid": "rId7"
+      },
+      {
+        "label": "Unit Staff",
+        "toSlide": 32,
+        "rid": "rId8"
+      },
+      {
+        "label": "Welcome To The DU",
+        "toSlide": 3,
+        "rid": "rId9"
+      },
+      {
+        "label": "Previous",
+        "toSlide": 35,
+        "rid": "rId10"
+      }
+    ]
+  },
+  "37": {
+    "id": 37,
+    "paras": [
+      "Home Screen",
+      "Next",
+      "PAGE 4 OF 6",
+      "Previous",
+      "Your Care",
+      "Unit",
+      "Environment",
+      "Unit Staff",
+      "Welcome To",
+      "The DU",
+      "Staff Nurses continued",
+      "Abioye\t\t\t  Elizabeth",
+      "Oyeyemi\t\t\t     Patel",
+      "Hobbies/Interests:",
+      "Documentaries, Reading, Travelling",
+      "Dislikes:",
+      "Noise, Chaos",
+      "Favourite Book:",
+      "Any good biography",
+      "Likes:",
+      "Friends & family, Holidays",
+      "Hobbies/Interests:",
+      "Reading, Knitting, Crocheting",
+      "Favourite Book:",
+      "The Hobbit"
+    ],
+    "actions": [
+      {
+        "label": "Home Screen",
+        "toSlide": 1,
+        "rid": "rId3"
+      },
+      {
+        "label": "Next",
+        "toSlide": 38,
+        "rid": "rId4"
+      },
+      {
+        "label": "Previous",
+        "toSlide": 36,
+        "rid": "rId6"
+      },
+      {
+        "label": "Your Care",
+        "toSlide": 4,
+        "rid": "rId7"
+      },
+      {
+        "label": "Unit Environment",
+        "toSlide": 18,
+        "rid": "rId8"
+      },
+      {
+        "label": "Unit Staff",
+        "toSlide": 32,
+        "rid": "rId9"
+      },
+      {
+        "label": "Welcome To The DU",
+        "toSlide": 3,
+        "rid": "rId10"
+      }
+    ]
+  },
+  "38": {
+    "id": 38,
+    "paras": [
+      "Home Screen",
+      "PAGE 5 OF 6",
+      "Previous",
+      "Your Care",
+      "Unit",
+      "Environment",
+      "Unit Staff",
+      "Welcome To",
+      "The DU",
+      "Next",
+      "Staff Nurses continued",
+      "Jaqueline\t\t\tVarria",
+      "Redhead\t\t\t  Russell-",
+      "White",
+      "Dislikes:",
+      "Tomatoes, Bees",
+      "Hobbies/Interests:",
+      "Motorcross Track",
+      "Favourite Film:",
+      "Beauty & The Beast (all versions)",
+      "Hobbies/Interests:",
+      "Writing poetry, Being active",
+      "Favourite Film:",
+      "Legally Blonde",
+      "Favourite Quote:",
+      "Life is short, so live your best life"
+    ],
+    "actions": [
+      {
+        "label": "Home Screen",
+        "toSlide": 1,
+        "rid": "rId3"
+      },
+      {
+        "label": "Previous",
+        "toSlide": 37,
+        "rid": "rId5"
+      },
+      {
+        "label": "Your Care",
+        "toSlide": 4,
+        "rid": "rId6"
+      },
+      {
+        "label": "Unit Environment",
+        "toSlide": 18,
+        "rid": "rId7"
+      },
+      {
+        "label": "Unit Staff",
+        "toSlide": 32,
+        "rid": "rId8"
+      },
+      {
+        "label": "Welcome To The DU",
+        "toSlide": 3,
+        "rid": "rId9"
+      },
+      {
+        "label": "Next",
+        "toSlide": 39,
+        "rid": "rId10"
+      }
+    ]
+  },
+  "39": {
+    "id": 39,
+    "paras": [
+      "Lilian",
+      "Nwogu",
+      "Home Screen",
+      "PAGE 6 OF 6",
+      "Likes:",
+      "Time with family, watching movies",
+      "Dislikes:",
+      "Egg",
+      "Favourite Film:",
+      "Comedy and Action films",
+      "Previous",
+      "Your Care",
+      "Unit",
+      "Environment",
+      "Unit Staff",
+      "Welcome To",
+      "The DU",
+      "Staff Nurses continued"
+    ],
+    "actions": [
+      {
+        "label": "Home Screen",
+        "toSlide": 1,
+        "rid": "rId3"
+      },
+      {
+        "label": "Previous",
+        "toSlide": 38,
+        "rid": "rId5"
+      },
+      {
+        "label": "Your Care",
+        "toSlide": 4,
+        "rid": "rId6"
+      },
+      {
+        "label": "Unit Environment",
+        "toSlide": 18,
+        "rid": "rId7"
+      },
+      {
+        "label": "Unit Staff",
+        "toSlide": 32,
+        "rid": "rId8"
+      },
+      {
+        "label": "Welcome To The DU",
+        "toSlide": 3,
+        "rid": "rId9"
+      }
+    ]
+  },
+  "40": {
+    "id": 40,
+    "paras": [
+      "Home Screen",
+      "Next",
+      "PAGE 1 OF 6",
+      "Hobbies/Interests:",
+      "Watching movies, hanging out with family",
+      "Favourite Music:",
+      "Inspirational songs",
+      "Top Tip in Life:",
+      "Slow & steady wins the race",
+      "Adeola\t\t          Oyewole",
+      "Agboola\t\t\tAkinyemi",
+      "Your Care",
+      "Unit",
+      "Environment",
+      "Unit Staff",
+      "Welcome To",
+      "The DU",
+      "Support Workers",
+      "Likes:",
+      "Good food, Visiting nature parks",
+      "Favourite Music:",
+      "Jazz, Dancehall, RnB",
+      "Favourite Quote:",
+      "If at first you don\u2019t succeed, try, try again"
+    ],
+    "actions": [
+      {
+        "label": "Home Screen",
+        "toSlide": 1,
+        "rid": "rId3"
+      },
+      {
+        "label": "Next",
+        "toSlide": 41,
+        "rid": "rId4"
+      },
+      {
+        "label": "Your Care",
+        "toSlide": 4,
+        "rid": "rId6"
+      },
+      {
+        "label": "Unit Environment",
+        "toSlide": 18,
+        "rid": "rId7"
+      },
+      {
+        "label": "Unit Staff",
+        "toSlide": 32,
+        "rid": "rId8"
+      },
+      {
+        "label": "Welcome To The DU",
+        "toSlide": 3,
+        "rid": "rId9"
+      }
+    ]
+  },
+  "41": {
+    "id": 41,
+    "paras": [
+      "Home Screen",
+      "Next",
+      "PAGE 1 OF 6",
+      "Disikes:",
+      "Avocados",
+      "Hobbies/Interests:",
+      "Photography, Going to the gym",
+      "Favourite Quote:",
+      "\u2018It doesn\u2019t cost anything to be kind\u2019",
+      "Leila\t\t\t\tMarcia",
+      "Brammer\t\t\t  Brissett",
+      "Your Care",
+      "Unit",
+      "Environment",
+      "Unit Staff",
+      "Welcome To",
+      "The DU",
+      "Support Workers",
+      "Disikes:",
+      "Bananas, most yellow food",
+      "Hobbies/Interests:",
+      "Making cards, Baking, Crocheting",
+      "Favourite Film:",
+      "Star Wars, Matrix, Green Mile",
+      "Previous"
+    ],
+    "actions": [
+      {
+        "label": "Home Screen",
+        "toSlide": 1,
+        "rid": "rId3"
+      },
+      {
+        "label": "Next",
+        "toSlide": 42,
+        "rid": "rId4"
+      },
+      {
+        "label": "Your Care",
+        "toSlide": 4,
+        "rid": "rId6"
+      },
+      {
+        "label": "Unit Environment",
+        "toSlide": 18,
+        "rid": "rId7"
+      },
+      {
+        "label": "Unit Staff",
+        "toSlide": 32,
+        "rid": "rId8"
+      },
+      {
+        "label": "Welcome To The DU",
+        "toSlide": 3,
+        "rid": "rId9"
+      },
+      {
+        "label": "Previous",
+        "toSlide": 40,
+        "rid": "rId16"
+      }
+    ]
+  },
+  "42": {
+    "id": 42,
+    "paras": [
+      "Home Screen",
+      "Next",
+      "PAGE 3 OF 6",
+      "Likes:",
+      "Socialising, Karaoke, Movies",
+      "Favourite Music:",
+      "1980s",
+      "Favourite Quote:",
+      "\u2018It is, what it is\u2019",
+      "Susan\t\t           Ambereen",
+      "Howe\t\t\tHussain",
+      "Your Care",
+      "Unit",
+      "Environment",
+      "Unit Staff",
+      "Welcome To",
+      "The DU",
+      "Support Workers",
+      "Previous",
+      "Hobbies/Interests:",
+      "Skiing, Long walks, Safari parks",
+      "Favourite Book:",
+      "The Power of Letting Go",
+      "Top Tip in Life:",
+      "Pray,Learn,Practice,Work,Inspire,Smile"
+    ],
+    "actions": [
+      {
+        "label": "Home Screen",
+        "toSlide": 1,
+        "rid": "rId3"
+      },
+      {
+        "label": "Next",
+        "toSlide": 43,
+        "rid": "rId4"
+      },
+      {
+        "label": "Your Care",
+        "toSlide": 4,
+        "rid": "rId6"
+      },
+      {
+        "label": "Unit Environment",
+        "toSlide": 18,
+        "rid": "rId7"
+      },
+      {
+        "label": "Unit Staff",
+        "toSlide": 32,
+        "rid": "rId8"
+      },
+      {
+        "label": "Welcome To The DU",
+        "toSlide": 3,
+        "rid": "rId9"
+      },
+      {
+        "label": "Previous",
+        "toSlide": 41,
+        "rid": "rId12"
+      }
+    ]
+  },
+  "43": {
+    "id": 43,
+    "paras": [
+      "Home Screen",
+      "Next",
+      "PAGE 4 OF 6",
+      "Dislikes:",
+      "Pineapple on pizza",
+      "Hobbies/Interests:",
+      "Theatre stage plays, Reading",
+      "Top Tip in Life:",
+      "Learn how to collaborate with people",
+      "Stephen\t\t            Adekunle",
+      "Ogbonna\t\t\t Ogunsanya",
+      "Previous",
+      "Your Care",
+      "Unit",
+      "Environment",
+      "Unit Staff",
+      "Welcome To",
+      "The DU",
+      "Likes:",
+      "Delicious food",
+      "Dislikes:",
+      "Being stuck in traffic",
+      "Favourite Book:",
+      "Gifted Hands by Ben Carson",
+      "Support Workers continued"
+    ],
+    "actions": [
+      {
+        "label": "Home Screen",
+        "toSlide": 1,
+        "rid": "rId3"
+      },
+      {
+        "label": "Next",
+        "toSlide": 44,
+        "rid": "rId4"
+      },
+      {
+        "label": "Previous",
+        "toSlide": 42,
+        "rid": "rId6"
+      },
+      {
+        "label": "Your Care",
+        "toSlide": 4,
+        "rid": "rId7"
+      },
+      {
+        "label": "Unit Environment",
+        "toSlide": 18,
+        "rid": "rId8"
+      },
+      {
+        "label": "Unit Staff",
+        "toSlide": 32,
+        "rid": "rId9"
+      },
+      {
+        "label": "Welcome To The DU",
+        "toSlide": 3,
+        "rid": "rId10"
+      }
+    ]
+  },
+  "44": {
+    "id": 44,
+    "paras": [
+      "Home Screen",
+      "Next",
+      "PAGE 5 OF 6",
+      "Likes:",
+      "Food, comedy shows, have a good laugh",
+      "Favourite Film:",
+      "Pretty Woman",
+      "Favourite Book:",
+      "The Pelican Brief",
+      "Temitope\t\t          Sarah",
+      "Ojobo\t\t            Parr",
+      "Previous",
+      "Your Care",
+      "Unit",
+      "Environment",
+      "Unit Staff",
+      "Welcome To",
+      "The DU",
+      "Likes:",
+      "Walking, Cooking, Time with family, Films",
+      "Dislikes:",
+      "Cats, Snakes",
+      "Favourite Music:",
+      "1980s",
+      "Support Workers continued"
+    ],
+    "actions": [
+      {
+        "label": "Home Screen",
+        "toSlide": 1,
+        "rid": "rId3"
+      },
+      {
+        "label": "Next",
+        "toSlide": 45,
+        "rid": "rId4"
+      },
+      {
+        "label": "Previous",
+        "toSlide": 43,
+        "rid": "rId6"
+      },
+      {
+        "label": "Your Care",
+        "toSlide": 4,
+        "rid": "rId7"
+      },
+      {
+        "label": "Unit Environment",
+        "toSlide": 18,
+        "rid": "rId8"
+      },
+      {
+        "label": "Unit Staff",
+        "toSlide": 32,
+        "rid": "rId9"
+      },
+      {
+        "label": "Welcome To The DU",
+        "toSlide": 3,
+        "rid": "rId10"
+      }
+    ]
+  },
+  "45": {
+    "id": 45,
+    "paras": [
+      "Home Screen",
+      "PAGE 6 OF 6",
+      "Hobbies/Interests:",
+      "Days out with family/friends, Exercise",
+      "Favourite Film:",
+      "All Disney movies",
+      "Favourite Quote:",
+      "\u2018Peace begins with a smile\u2019",
+      "Maria\t\t            Kelly",
+      "Rassetta\t\t\tWright",
+      "Previous",
+      "Your Care",
+      "Unit",
+      "Environment",
+      "Unit Staff",
+      "Welcome To",
+      "The DU",
+      "Support Workers continued",
+      "Hobbies/Interests:",
+      "Swimming, Gym, Cinema, Walking dog",
+      "Favourite Book:",
+      "Anything by Martina Cole, Autobiography",
+      "Favourite Quote:",
+      "\u2018In a world you can be anything, be kind\u2019"
+    ],
+    "actions": [
+      {
+        "label": "Home Screen",
+        "toSlide": 1,
+        "rid": "rId3"
+      },
+      {
+        "label": "Previous",
+        "toSlide": 44,
+        "rid": "rId5"
+      },
+      {
+        "label": "Your Care",
+        "toSlide": 4,
+        "rid": "rId6"
+      },
+      {
+        "label": "Unit Environment",
+        "toSlide": 18,
+        "rid": "rId7"
+      },
+      {
+        "label": "Unit Staff",
+        "toSlide": 32,
+        "rid": "rId8"
+      },
+      {
+        "label": "Welcome To The DU",
+        "toSlide": 3,
+        "rid": "rId9"
+      }
+    ]
+  },
+  "46": {
+    "id": 46,
+    "paras": [
+      "Alex Mckeen",
+      "Home Screen",
+      "Your Care",
+      "Unit",
+      "Environment",
+      "Unit Staff",
+      "Welcome To",
+      "The DU",
+      "Hobbies/Interests:",
+      "Lego, Cinema, Walking, Gym, Jokes",
+      "Favourite Film:",
+      "Too many to choose \u2013 I like a lot",
+      "Favourite Quote:",
+      "\u2018I\u2019m the best  at what I do\u2026.\u2019",
+      "Team Administrator"
+    ],
+    "actions": [
+      {
+        "label": "Home Screen",
+        "toSlide": 1,
+        "rid": "rId3"
+      },
+      {
+        "label": "Your Care",
+        "toSlide": 4,
+        "rid": "rId5"
+      },
+      {
+        "label": "Unit Environment",
+        "toSlide": 18,
+        "rid": "rId6"
+      },
+      {
+        "label": "Unit Staff",
+        "toSlide": 32,
+        "rid": "rId7"
+      },
+      {
+        "label": "Welcome To The DU",
+        "toSlide": 3,
+        "rid": "rId8"
+      }
+    ]
+  },
+  "47": {
+    "id": 47,
+    "paras": [
+      "Because the Decisions Unit is a training ward, you will regularly see Student Nurses and Medical Students on the ward.",
+      "From time-to-time, they may be involved with your care, and whilst your co-operation is very valuable, if you don\u2019t want them involved you can say so.",
+      "Home Screen",
+      "Your Care",
+      "Unit",
+      "Environment",
+      "Unit Staff",
+      "Welcome To",
+      "The DU",
+      "Students"
+    ],
+    "actions": [
+      {
+        "label": "Home Screen",
+        "toSlide": 1,
+        "rid": "rId4"
+      },
+      {
+        "label": "Your Care",
+        "toSlide": 4,
+        "rid": "rId5"
+      },
+      {
+        "label": "Unit Environment",
+        "toSlide": 18,
+        "rid": "rId6"
+      },
+      {
+        "label": "Unit Staff",
+        "toSlide": 32,
+        "rid": "rId7"
+      },
+      {
+        "label": "Welcome To The DU",
+        "toSlide": 3,
+        "rid": "rId8"
+      }
+    ]
+  },
+  "48": {
+    "id": 48,
+    "paras": [
+      "Home Screen",
+      "Your Care",
+      "Unit",
+      "Environment",
+      "Unit Staff",
+      "Welcome To",
+      "The DU",
+      "Our Board of Directors",
+      "Next"
+    ],
+    "actions": [
+      {
+        "label": "Home Screen",
+        "toSlide": 1,
+        "rid": "rId3"
+      },
+      {
+        "label": "Your Care",
+        "toSlide": 4,
+        "rid": "rId5"
+      },
+      {
+        "label": "Unit Environment",
+        "toSlide": 18,
+        "rid": "rId6"
+      },
+      {
+        "label": "Unit Staff",
+        "toSlide": 32,
+        "rid": "rId7"
+      },
+      {
+        "label": "Welcome To The DU",
+        "toSlide": 3,
+        "rid": "rId8"
+      },
+      {
+        "label": "Next",
+        "toSlide": 49,
+        "rid": "rId14"
+      }
+    ]
+  },
+  "49": {
+    "id": 49,
+    "paras": [
+      "Home Screen",
+      "Your Care",
+      "Unit",
+      "Environment",
+      "Unit Staff",
+      "Welcome To",
+      "The DU",
+      "Our Executive Team",
+      "Previous"
+    ],
+    "actions": [
+      {
+        "label": "Home Screen",
+        "toSlide": 1,
+        "rid": "rId3"
+      },
+      {
+        "label": "Your Care",
+        "toSlide": 4,
+        "rid": "rId5"
+      },
+      {
+        "label": "Unit Environment",
+        "toSlide": 18,
+        "rid": "rId6"
+      },
+      {
+        "label": "Unit Staff",
+        "toSlide": 32,
+        "rid": "rId7"
+      },
+      {
+        "label": "Welcome To The DU",
+        "toSlide": 3,
+        "rid": "rId8"
+      },
+      {
+        "label": "Previous",
+        "toSlide": 48,
+        "rid": "rId14"
+      }
+    ]
+  },
+  "50": {
+    "id": 50,
+    "paras": [
+      "As an inpatient, you may be prescribed medications as part of your treatment.",
+      "If you bring any medicines onto the ward, we will store these in a locked medicine cupboard.",
+      "At prescribed times of the day, nursing staff will give you your medication from the clinic room. We serve one person at a time to give individuals some privacy, so please allow the person in front of you enough time.",
+      "This section of W.E.S.T. will provide you with information about your prescribed medication. If you require a printed version, please speak to a member of staff who will be more than happy to provide this.",
+      "Medications -",
+      "Information",
+      "Home Screen",
+      "Introduction"
+    ],
+    "actions": [
+      {
+        "label": "Medications - Information",
+        "toSlide": 51,
+        "rid": "rId4"
+      },
+      {
+        "label": "Home Screen",
+        "toSlide": 1,
+        "rid": "rId5"
+      }
+    ]
+  },
+  "51": {
+    "id": 51,
+    "paras": [
+      "This section of W.E.S.T. will provide you with information about your prescribed medication. If you require a printed version, please speak to a member of staff who will be more than happy to provide this.",
+      "Clomethiazole",
+      "- Flupheazine",
+      "Flurazepam",
+      "- Melatonin",
+      "Melperone",
+      "- Pericyazine",
+      "Trazadone -",
+      "Zuclopenthixol",
+      "Please select an option.",
+      "Home Screen",
+      "Medications -",
+      "Introduction",
+      "Acamprosate",
+      "- Clobazam",
+      "Perphenazine -",
+      "Tranylcypromine",
+      "Information"
+    ],
+    "actions": [
+      {
+        "label": "Clomethiazole - Flupheazine",
+        "toSlide": 53,
+        "rid": "rId4"
+      },
+      {
+        "label": "Flurazepam - Melatonin",
+        "toSlide": 54,
+        "rid": "rId5"
+      },
+      {
+        "label": "Melperone - Pericyazine",
+        "toSlide": 55,
+        "rid": "rId6"
+      },
+      {
+        "label": "Trazadone - Zuclopenthixol",
+        "toSlide": 57,
+        "rid": "rId7"
+      },
+      {
+        "label": "Home Screen",
+        "toSlide": 1,
+        "rid": "rId8"
+      },
+      {
+        "label": "Medications - Introduction",
+        "toSlide": 50,
+        "rid": "rId9"
+      },
+      {
+        "label": "Acamprosate - Clobazam",
+        "toSlide": 52,
+        "rid": "rId10"
+      },
+      {
+        "label": "Perphenazine - Tranylcypromine",
+        "toSlide": 56,
+        "rid": "rId11"
+      }
+    ]
+  },
+  "52": {
+    "id": 52,
+    "paras": [
+      "Home Screen",
+      "Medications -",
+      "Information",
+      "Medications -",
+      "Introduction",
+      "Please select an option.",
+      "Acamprosate",
+      "Agomelatine",
+      "Alprazolam",
+      "Amisulpride",
+      "Amitriptyline",
+      "Aripiprazole",
+      "Aripiprazole (depot)",
+      "Asenapine",
+      "Atomoxetine",
+      "Atropine (eye drops)",
+      "Baclofen",
+      "Benperidol",
+      "Benzatropine",
+      "Brexpiprazole",
+      "Buprennorphine",
+      "Buprennorphine\t(depot)",
+      "Bupropion",
+      "Buspirone",
+      "Carbamazepine",
+      "Cariprazine",
+      "Chlordiazepoxide",
+      "Chlorpromazine",
+      "Citalopram",
+      "Clobazam",
+      "A to C"
+    ],
+    "actions": [
+      {
+        "label": "Home Screen",
+        "toSlide": 1,
+        "rid": "rId4"
+      },
+      {
+        "label": "Medications - Information",
+        "toSlide": 51,
+        "rid": "rId5"
+      },
+      {
+        "label": "Medications - Introduction",
+        "toSlide": 50,
+        "rid": "rId6"
+      }
+    ]
+  },
+  "53": {
+    "id": 53,
+    "paras": [
+      "Home Screen",
+      "Medications -",
+      "Information",
+      "Medications -",
+      "Introduction",
+      "Clomethiazole (alcohol)",
+      "Clomethiazole (sleep)",
+      "Clomipramine",
+      "Clonazepam",
+      "Clonidine",
+      "Clozapine",
+      "Desmopressin",
+      "Dexamfetamine",
+      "Diazepam",
+      "Diphenhydramine",
+      "Disulfiram",
+      "Donepezil",
+      "Dosulepin",
+      "Doxazosin",
+      "Doxepin",
+      "Droperidol",
+      "Duloxetine",
+      "Escitalopram",
+      "Esketamine",
+      "Fluoxetine",
+      "Flupentixol (psychosis)",
+      "Flupentixol (depot)",
+      "Flupentixol (depression)",
+      "Flupheazine (depot)",
+      "C to E",
+      "Please select an option."
+    ],
+    "actions": [
+      {
+        "label": "Home Screen",
+        "toSlide": 1,
+        "rid": "rId4"
+      },
+      {
+        "label": "Medications - Information",
+        "toSlide": 51,
+        "rid": "rId5"
+      },
+      {
+        "label": "Medications - Introduction",
+        "toSlide": 50,
+        "rid": "rId6"
+      }
+    ]
+  },
+  "54": {
+    "id": 54,
+    "paras": [
+      "Home Screen",
+      "Medications -",
+      "Information",
+      "Medications -",
+      "Introduction",
+      "Flurazepam",
+      "Fluvoxamine",
+      "Gabapentin",
+      "Galantamine",
+      "Guanfacine (adult)",
+      "Haloperidol",
+      "Haloperidol (depot)",
+      "Hyoscine",
+      "Imipramine",
+      "Isocarboxid",
+      "Lamotrigine",
+      "Levomepromazine",
+      "Levothyroxine",
+      "Liothyronine",
+      "Lisdexfetamine (adult)",
+      "Lithium",
+      "Lithium (citrate)",
+      "Lofepramine",
+      "Loprazolam",
+      "Lorazepam",
+      "Lorazepam (catatonia)",
+      "Lormetazepam",
+      "Lurasidone",
+      "Melatonin",
+      "Please select an option.",
+      "F to M"
+    ],
+    "actions": [
+      {
+        "label": "Home Screen",
+        "toSlide": 1,
+        "rid": "rId4"
+      },
+      {
+        "label": "Medications - Information",
+        "toSlide": 51,
+        "rid": "rId5"
+      },
+      {
+        "label": "Medications - Introduction",
+        "toSlide": 50,
+        "rid": "rId6"
+      }
+    ]
+  },
+  "55": {
+    "id": 55,
+    "paras": [
+      "Home Screen",
+      "Medications -",
+      "Information",
+      "Medications -",
+      "Introduction",
+      "Melperone",
+      "Memantine",
+      "Methadone",
+      "Methylphenidate (adult)",
+      "Mianserin",
+      "Mirtazapine",
+      "Moclobemide",
+      "Modafinil",
+      "Nalmefene",
+      "Naltrexone",
+      "Nitrazepam",
+      "Nortriptyline",
+      "Olanzapine",
+      "Olanzapine (depot)",
+      "Orphenadrine",
+      "Oxazepam",
+      "Oxcarbazepine",
+      "Oxprenolol",
+      "Pabrinex",
+      "Palperidone",
+      "Palperidone (depot)",
+      "Paroxetine",
+      "Penfluridol",
+      "Pericyazine",
+      "M to P",
+      "Please select an option."
+    ],
+    "actions": [
+      {
+        "label": "Home Screen",
+        "toSlide": 1,
+        "rid": "rId4"
+      },
+      {
+        "label": "Medications - Information",
+        "toSlide": 51,
+        "rid": "rId5"
+      },
+      {
+        "label": "Medications - Introduction",
+        "toSlide": 50,
+        "rid": "rId6"
+      }
+    ]
+  },
+  "56": {
+    "id": 56,
+    "paras": [
+      "Home Screen",
+      "Medications -",
+      "Information",
+      "Medications -",
+      "Introduction",
+      "Perphenazine",
+      "Phenelzine",
+      "Pimozide",
+      "Pirenzepine",
+      "Prazosin",
+      "Pregabalin",
+      "Procyclidine",
+      "Promazine",
+      "Promethazine",
+      "Propranolol",
+      "Quetiapine",
+      "Reboxetine",
+      "Risperidone",
+      "Risperidone (depot)",
+      "Rivastigmine",
+      "Rivastigmine (patches)",
+      "Sertraline",
+      "Sodiumoxybate",
+      "St. Johns Wort",
+      "Sulperide",
+      "Temazepam",
+      "Thiamine",
+      "Topiramate",
+      "Tranylcypromine",
+      "P to T",
+      "Please select an option."
+    ],
+    "actions": [
+      {
+        "label": "Home Screen",
+        "toSlide": 1,
+        "rid": "rId4"
+      },
+      {
+        "label": "Medications - Information",
+        "toSlide": 51,
+        "rid": "rId5"
+      },
+      {
+        "label": "Medications - Introduction",
+        "toSlide": 50,
+        "rid": "rId6"
+      }
+    ]
+  },
+  "57": {
+    "id": 57,
+    "paras": [
+      "Home Screen",
+      "Medications -",
+      "Information",
+      "Medications -",
+      "Introduction",
+      "Trazadone",
+      "Trifluoperazine",
+      "Trihexyphenidyl",
+      "Trimipramine",
+      "Valproate",
+      "Varenicline",
+      "Venlafaxine",
+      "Vitamin B",
+      "Vortioxetine",
+      "Zolpidem",
+      "Zopiclone",
+      "Zuclopenthixol",
+      "Zuclopenthixol (depot)",
+      "T to Z",
+      "Please select an option."
+    ],
+    "actions": [
+      {
+        "label": "Home Screen",
+        "toSlide": 1,
+        "rid": "rId4"
+      },
+      {
+        "label": "Medications - Information",
+        "toSlide": 51,
+        "rid": "rId5"
+      },
+      {
+        "label": "Medications - Introduction",
+        "toSlide": 50,
+        "rid": "rId6"
+      }
+    ]
+  },
+  "58": {
+    "id": 58,
+    "paras": [
+      "Compliments",
+      "Complaints",
+      "Please select an option.",
+      "Service",
+      "User Groups",
+      "Chaplaincy",
+      "C.A.B",
+      "Home Screen",
+      "Care Quality",
+      "Commission",
+      "Other Services",
+      "Friends &",
+      "Family Test",
+      "Inpatient",
+      "Cultural",
+      "Advocacy"
+    ],
+    "actions": [
+      {
+        "label": "Compliments Complaints",
+        "toSlide": 65,
+        "rid": "rId5"
+      },
+      {
+        "label": "Service User Groups",
+        "toSlide": 70,
+        "rid": "rId6"
+      },
+      {
+        "label": "Chaplaincy",
+        "toSlide": 68,
+        "rid": "rId7"
+      },
+      {
+        "label": "C.A.B",
+        "toSlide": 61,
+        "rid": "rId8"
+      },
+      {
+        "label": "Home Screen",
+        "toSlide": 1,
+        "rid": "rId9"
+      },
+      {
+        "label": "Care Quality Commission",
+        "toSlide": 59,
+        "rid": "rId10"
+      },
+      {
+        "label": "Friends & Family Test",
+        "toSlide": 67,
+        "rid": "rId11"
+      },
+      {
+        "label": "Inpatient Cultural Advocacy",
+        "toSlide": 74,
+        "rid": "rId12"
+      }
+    ]
+  },
+  "59": {
+    "id": 59,
+    "paras": [
+      "Commissioners visit hospitals regularly to meet patients and check that they are being treated properly under the Mental Health Act. If you are in hospital when a Commissioner visits, you can speak to them then. The ward manager can tell you the date of the next visit.",
+      "If you ask us to investigate a complaint, we will usually ask you to complain to the service provider before we consider an investigation ourselves. If you need us to, we can help you make your complaint to the service provider.",
+      "When we receive a complaint, we first decide whether it is a complaint that we can help with. If we can't help, we will tell you why not and whether anyone else might be able to help you.",
+      "Next",
+      "Home Screen",
+      "Other",
+      "Services",
+      "Menu",
+      "Care Quality Commission",
+      "PAGE 1 OF 2"
+    ],
+    "actions": [
+      {
+        "label": "Next",
+        "toSlide": 60,
+        "rid": "rId4"
+      },
+      {
+        "label": "Home Screen",
+        "toSlide": 1,
+        "rid": "rId5"
+      },
+      {
+        "label": "Other Services Menu",
+        "toSlide": 58,
+        "rid": "rId6"
+      }
+    ]
+  },
+  "60": {
+    "id": 60,
+    "paras": [
+      "If we can look into it, we will write to tell you what will happen next. In either case, we aim to send our first reply within three working days.",
+      "You can write to us at:",
+      "Care Quality Commission",
+      "Maid Marian House",
+      "56 Hounds Gate",
+      "NOTTINGHAM",
+      "NG1 6BG",
+      "Or you can telephone them on: 0115 943 7100",
+      "Previous",
+      "Home Screen",
+      "Other",
+      "Services",
+      "Menu",
+      "Care Quality Commission continued",
+      "PAGE 2 OF 2"
+    ],
+    "actions": [
+      {
+        "label": "Previous",
+        "toSlide": 59,
+        "rid": "rId4"
+      },
+      {
+        "label": "Home Screen",
+        "toSlide": 1,
+        "rid": "rId5"
+      },
+      {
+        "label": "Other Services Menu",
+        "toSlide": 58,
+        "rid": "rId6"
+      }
+    ]
+  },
+  "61": {
+    "id": 61,
+    "paras": [
+      "We are a specialist unit within Sheffield Citizens Advice for people using",
+      "Mental Health Services in Sheffield.",
+      "We can help you with your benefits, debts and",
+      "housing problems. We can also help you with",
+      "work related issues and many other areas of",
+      "daily life that may be causing you stress or anxiety.",
+      "Our service is FREE, CONFIDENTIAL and",
+      "INDEPENDENT.",
+      "Home Screen",
+      "Other",
+      "Services",
+      "Menu",
+      "Next",
+      "Citizens Advice Bureau",
+      "PAGE 1 OF 4"
+    ],
+    "actions": [
+      {
+        "label": "Home Screen",
+        "toSlide": 1,
+        "rid": "rId6"
+      },
+      {
+        "label": "Other Services Menu",
+        "toSlide": 58,
+        "rid": "rId7"
+      },
+      {
+        "label": "Next",
+        "toSlide": 62,
+        "rid": "rId8"
+      }
+    ]
+  },
+  "62": {
+    "id": 62,
+    "paras": [
+      "The Sheffield Citizens Advice Mental Health Unit advice service gives priority to inpatients at the Michael Carlisle and Longley Centres.",
+      "If you are living in the community but are unable to get to your local advice service because of your mental health issues, we may be able to see you.",
+      "To find out if we are able to help you, please phone: 0114 271 8025 or email us: smhcab@cabnet.org.uk",
+      "If you are able to use your local advice service, visit www.advicesheffield.org.uk",
+      "to find one near you.",
+      "Home Screen",
+      "Other",
+      "Services",
+      "Menu",
+      "Next",
+      "Previous",
+      "Citizens Advice Bureau continued",
+      "PAGE 2 OF 4"
+    ],
+    "actions": [
+      {
+        "label": "Home Screen",
+        "toSlide": 1,
+        "rid": "rId4"
+      },
+      {
+        "label": "Other Services Menu",
+        "toSlide": 58,
+        "rid": "rId5"
+      },
+      {
+        "label": "Next",
+        "toSlide": 63,
+        "rid": "rId6"
+      },
+      {
+        "label": "Previous",
+        "toSlide": 61,
+        "rid": "rId7"
+      }
+    ]
+  },
+  "63": {
+    "id": 63,
+    "paras": [
+      "For inpatients:",
+      "We have appointment sessions at both inpatient sites in Sheffield at the",
+      "Michael Carlisle and Longley centres.",
+      "For people in the community:",
+      "We may be able to see people at community",
+      "services or a venue of your choice.",
+      "Home visits:",
+      "If you need to be visited at home we will do our",
+      "best to come out and see you.",
+      "Home Screen",
+      "Other",
+      "Services",
+      "Menu",
+      "Next",
+      "Previous",
+      "Citizens Advice Bureau continued",
+      "PAGE 3 OF 4"
+    ],
+    "actions": [
+      {
+        "label": "Home Screen",
+        "toSlide": 1,
+        "rid": "rId5"
+      },
+      {
+        "label": "Other Services Menu",
+        "toSlide": 58,
+        "rid": "rId6"
+      },
+      {
+        "label": "Next",
+        "toSlide": 64,
+        "rid": "rId7"
+      },
+      {
+        "label": "Previous",
+        "toSlide": 62,
+        "rid": "rId8"
+      }
+    ]
+  },
+  "64": {
+    "id": 64,
+    "paras": [
+      "If you would like to say something positive, have a complaint or have any suggestions as to how our service can be improved, please contact:",
+      "Operations Manager",
+      "Sheffield Citizens Advice",
+      "Mental Health Unit",
+      "Michael Carlisle Centre",
+      "Osborne Road",
+      "Sheffield",
+      "S11 9BF",
+      "Home Screen",
+      "Other",
+      "Services",
+      "Menu",
+      "Previous",
+      "Citizens Advice Bureau continued",
+      "PAGE 4 OF 4"
+    ],
+    "actions": [
+      {
+        "label": "Home Screen",
+        "toSlide": 1,
+        "rid": "rId4"
+      },
+      {
+        "label": "Other Services Menu",
+        "toSlide": 58,
+        "rid": "rId5"
+      },
+      {
+        "label": "Previous",
+        "toSlide": 63,
+        "rid": "rId6"
+      }
+    ]
+  },
+  "65": {
+    "id": 65,
+    "paras": [
+      "Under the NHS Complaints Procedure, a complaint can be made by a current or former patient, or person affected by or likely to be affected by the actions of the Trust. A complaint can also be made by someone acting on behalf of the patient or individual, with their consent.",
+      "The complaint should be made within 12 months of the event which caused the problem, or within 12 months of the complainant becoming aware of a cause for complaint.",
+      "There is discretion to extend this time limit where it would be unreasonable in the circumstances for the complaint to have been made earlier, and where it is still possible to investigate the facts of the case.",
+      "Home Screen",
+      "Other",
+      "Services",
+      "Menu",
+      "Next",
+      "Compliments & Complaints",
+      "PAGE 1 OF 2"
+    ],
+    "actions": [
+      {
+        "label": "Home Screen",
+        "toSlide": 1,
+        "rid": "rId4"
+      },
+      {
+        "label": "Other Services Menu",
+        "toSlide": 58,
+        "rid": "rId5"
+      },
+      {
+        "label": "Next",
+        "toSlide": 66,
+        "rid": "rId6"
+      }
+    ]
+  },
+  "66": {
+    "id": 66,
+    "paras": [
+      "You can put your complaint in the form of a letter to the Complaints Department or e-mail us. Alternatively, you may wish to telephone us to discuss your concerns.",
+      "Complaints Department",
+      "Sheffield Health & Partnership University NHS Foundation Trust",
+      "Centre Court,",
+      "Atlas Way,",
+      "Sheffield",
+      "S4 7QQ",
+      "Tel. 0114 2718956",
+      "Email. complaints@shsc.nhs.uk",
+      "Home Screen",
+      "Other",
+      "Services",
+      "Menu",
+      "Previous",
+      "Compliments & Complaints",
+      "PAGE 2 OF 2"
+    ],
+    "actions": [
+      {
+        "label": "Home Screen",
+        "toSlide": 1,
+        "rid": "rId4"
+      },
+      {
+        "label": "Other Services Menu",
+        "toSlide": 58,
+        "rid": "rId5"
+      },
+      {
+        "label": "Previous",
+        "toSlide": 65,
+        "rid": "rId6"
+      }
+    ]
+  },
+  "67": {
+    "id": 67,
+    "paras": [
+      "The Friends and Family Test (FFT) is an important feedback tool that helps us understand whether you are happy with the service provided, or where",
+      "improvements are needed.",
+      "It is open to service users and carers to complete. It's quick",
+      "to complete and responses are anonymous.",
+      "FFT can be completed either online using this QR code or",
+      "on paper, please ask a member of staff for a card to",
+      "complete.",
+      "If you would like more information, please email: engage@shsc.nhs.uk",
+      "Home Screen",
+      "Other",
+      "Services",
+      "Menu",
+      "The Friends and Family Test"
+    ],
+    "actions": [
+      {
+        "label": "Home Screen",
+        "toSlide": 1,
+        "rid": "rId4"
+      },
+      {
+        "label": "Other Services Menu",
+        "toSlide": 58,
+        "rid": "rId5"
+      }
+    ]
+  },
+  "68": {
+    "id": 68,
+    "paras": [
+      "The Chaplaincy Team are here to help you with any spiritual or religious strengths/needs you may have. We see spirituality as being the part of you that makes up your identity, your hopes and dreams - which means it can play",
+      "Home Screen",
+      "Next",
+      "PAGE 1 OF 2",
+      "Other",
+      "Services",
+      "Menu",
+      "play a key part in your recovery whetheryou consider yourself religious or not.",
+      "We are able to help both on the wards and in building support networks in the community. We have Christian and Muslim chaplains and have the ability to contact representatives of other faith communities on request.",
+      "Chaplaincy"
+    ],
+    "actions": [
+      {
+        "label": "Home Screen",
+        "toSlide": 1,
+        "rid": "rId4"
+      },
+      {
+        "label": "Next",
+        "toSlide": 69,
+        "rid": "rId5"
+      },
+      {
+        "label": "Other Services Menu",
+        "toSlide": 58,
+        "rid": "rId6"
+      }
+    ]
+  },
+  "69": {
+    "id": 69,
+    "paras": [
+      "There is a chapel and a prayer room located at the Longley Centre, if you wish to use this facility, please speak to a member of the nursing team.",
+      "Please feel free to visit the Chapel or Prayer Room for some relaxation time off the unit.",
+      "If you would like to talk to a chaplain or other minister let a member of staff know or contact the Chaplaincy directly on\u2026",
+      "Telephone: 0114 2718022.",
+      "E-mail: chaplains@shsc.nhs.uk",
+      "Home Screen",
+      "Previous",
+      "Other",
+      "Services",
+      "Menu",
+      "Chaplaincy continued",
+      "PAGE 2 OF 2"
+    ],
+    "actions": [
+      {
+        "label": "Home Screen",
+        "toSlide": 1,
+        "rid": "rId4"
+      },
+      {
+        "label": "Previous",
+        "toSlide": 68,
+        "rid": "rId5"
+      },
+      {
+        "label": "Other Services Menu",
+        "toSlide": 58,
+        "rid": "rId6"
+      }
+    ]
+  },
+  "70": {
+    "id": 70,
+    "paras": [
+      "Home Screen",
+      "Other",
+      "Services",
+      "Menu",
+      "Next",
+      "Service User Groups",
+      "Would you like to meet other people who have had similar experiences to you? Want to use your experiences to help make improvements to our services? Our service user groups are a great opportunity to do just that.",
+      "We have a range of service user groups that you can get involved in to share your views and make sure your voice is heard.",
+      "The groups are an invaluable way for us to gather important feedback on our services, help make decisions and share details about what\u2019s going on in the Trust.",
+      "You can find out more about the range of groups you can get involved in over the next few pages.",
+      "PAGE 1 OF 4"
+    ],
+    "actions": [
+      {
+        "label": "Home Screen",
+        "toSlide": 1,
+        "rid": "rId4"
+      },
+      {
+        "label": "Other Services Menu",
+        "toSlide": 58,
+        "rid": "rId5"
+      },
+      {
+        "label": "Next",
+        "toSlide": 71,
+        "rid": "rId6"
+      }
+    ]
+  },
+  "71": {
+    "id": 71,
+    "paras": [
+      "Home Screen",
+      "Previous",
+      "Other",
+      "Services",
+      "Menu",
+      "Sun:Rise Central",
+      "Meeting every fourth Wednesday of the month, our Sun:Rise Central group is for anyone using mental health services in Sheffield.",
+      "They meet at Sheffield Flourish, 4 Windrush Way, Sheffield S3 8JU.",
+      "Stronger Together",
+      "The Stronger Together Group is made up from people accessing our Early Intervention in Psychosis service.",
+      "They meet monthly at the Limbrick Centre.",
+      "Service User Groups continued",
+      "Next",
+      "PAGE 2 OF 4"
+    ],
+    "actions": [
+      {
+        "label": "Home Screen",
+        "toSlide": 1,
+        "rid": "rId4"
+      },
+      {
+        "label": "Previous",
+        "toSlide": 70,
+        "rid": "rId5"
+      },
+      {
+        "label": "Other Services Menu",
+        "toSlide": 58,
+        "rid": "rId6"
+      },
+      {
+        "label": "Next",
+        "toSlide": 72,
+        "rid": "rId7"
+      }
+    ]
+  },
+  "72": {
+    "id": 72,
+    "paras": [
+      "Home Screen",
+      "Previous",
+      "Other",
+      "Services",
+      "Menu",
+      "Service User Groups continued",
+      "Helping One Another",
+      "The Helping One Another Group is a peer support group for service users, carers and families being cared for by the Older Adults Community Mental Health Team and Older Adults Home Treatment Teams.",
+      "The group meets every second Thursday of the month at Edmund Road, between 1pm and 3pm.",
+      "Come along to connect with other service users in a supportive environment. You can find out what's happening at the Trust and the opportunities you have to get involved.",
+      "If you would like to find out more you can get in touch on helpingoneanothergroup@shsc.nhs.uk",
+      "Next",
+      "PAGE 3 OF 4"
+    ],
+    "actions": [
+      {
+        "label": "Home Screen",
+        "toSlide": 1,
+        "rid": "rId4"
+      },
+      {
+        "label": "Previous",
+        "toSlide": 71,
+        "rid": "rId5"
+      },
+      {
+        "label": "Other Services Menu",
+        "toSlide": 58,
+        "rid": "rId6"
+      },
+      {
+        "label": "Next",
+        "toSlide": 73,
+        "rid": "rId7"
+      }
+    ]
+  },
+  "73": {
+    "id": 73,
+    "paras": [
+      "Home Screen",
+      "Previous",
+      "Other",
+      "Services",
+      "Menu",
+      "Service User Groups continued",
+      "Sunlight",
+      "The Sunlight service user group is run by people receiving care from our Recovery Service North. They meet every third Thursday of the month at Morrisons in Hillsborough from 1pm to 3pm.",
+      "Sheffield Dementia Involvement Group (SHINDIG)",
+      "The Sheffield Dementia Involvement Group, is a forum for people living with Dementia in Sheffield, as well as family and carers, to share ideas, views and opinions on services in the city.",
+      "This group is popular with people receiving support from our Older Adults Community Mental Health Team and Memory Service.",
+      "They meet four times a year at the Quaker Meeting House.",
+      "PAGE 4 OF 4"
+    ],
+    "actions": [
+      {
+        "label": "Home Screen",
+        "toSlide": 1,
+        "rid": "rId4"
+      },
+      {
+        "label": "Previous",
+        "toSlide": 72,
+        "rid": "rId5"
+      },
+      {
+        "label": "Other Services Menu",
+        "toSlide": 58,
+        "rid": "rId6"
+      }
+    ]
+  },
+  "74": {
+    "id": 74,
+    "paras": [
+      "Pakistan Muslim Centre (PMC) \u201cBeing There\u201d Workers - Inpatient Cultural Advocacy Link Workers are here to:",
+      "Meet the cultural and religious needs of service users.",
+      "Help advocate for the care and treatment you may need.",
+      "Provide emotional and practical support for you and/or your family.",
+      "Direct you to activities that can help you to recover.",
+      "Signpost you and your family members to other services that can provide help and support.",
+      "Help promote a positive outcome during your admission.",
+      "Liaise with the Home Treatment Service.",
+      "Next",
+      "Home Screen",
+      "Other",
+      "Services",
+      "Menu",
+      "Inpatient Cultural Advocacy Link Workers",
+      "PAGE 1 OF 3"
+    ],
+    "actions": [
+      {
+        "label": "Next",
+        "toSlide": 75,
+        "rid": "rId4"
+      },
+      {
+        "label": "Home Screen",
+        "toSlide": 1,
+        "rid": "rId5"
+      },
+      {
+        "label": "Other Services Menu",
+        "toSlide": 58,
+        "rid": "rId6"
+      }
+    ]
+  },
+  "75": {
+    "id": 75,
+    "paras": [
+      "Home Screen",
+      "Other",
+      "Services",
+      "Menu",
+      "Inpatient Cultural Advocacy Link Workers continued",
+      "PAGE 2 OF 3",
+      "Why Contact us? You have the power to change how you, and others receive care on the wards. How to contact us? Email or call us",
+      "Previous",
+      "Next"
+    ],
+    "actions": [
+      {
+        "label": "Home Screen",
+        "toSlide": 1,
+        "rid": "rId4"
+      },
+      {
+        "label": "Other Services Menu",
+        "toSlide": 58,
+        "rid": "rId5"
+      },
+      {
+        "label": "Previous",
+        "toSlide": 74,
+        "rid": "rId10"
+      },
+      {
+        "label": "Next",
+        "toSlide": 76,
+        "rid": "rId11"
+      }
+    ]
+  },
+  "76": {
+    "id": 76,
+    "paras": [
+      "Home Screen",
+      "Other",
+      "Services",
+      "Menu",
+      "Inpatient Cultural Advocacy Link Workers continued",
+      "PAGE 3 OF 3",
+      "Meet our Race Equity Lead - Sheffield African Caribbean Mental Health Association (SACMHA) Race Equity Lead.",
+      "I am here to:",
+      "Help understand and reduce the use of restrictive and secluded practices.",
+      "Support you following any post-incidents.",
+      "Explore interventions with you to avoid further incidents.",
+      "Talk to staff and service users minoritised by race.",
+      "Provide more information about my role.",
+      "Previous"
+    ],
+    "actions": [
+      {
+        "label": "Home Screen",
+        "toSlide": 1,
+        "rid": "rId4"
+      },
+      {
+        "label": "Other Services Menu",
+        "toSlide": 58,
+        "rid": "rId5"
+      },
+      {
+        "label": "Previous",
+        "toSlide": 75,
+        "rid": "rId8"
+      }
+    ]
+  },
+  "77": {
+    "id": 77,
+    "paras": [
+      "Credits",
+      "Designed by:",
+      "I.T Support:",
+      "A. C. Mckeen",
+      "Anthony Poole",
+      "Home Screen",
+      "Medications",
+      "Ward",
+      "Information",
+      "Other",
+      "Services"
+    ],
+    "actions": [
+      {
+        "label": "Home Screen",
+        "toSlide": 1,
+        "rid": "rId4"
+      },
+      {
+        "label": "Medications",
+        "toSlide": 50,
+        "rid": "rId5"
+      },
+      {
+        "label": "Ward Information",
+        "toSlide": 3,
+        "rid": "rId6"
+      },
+      {
+        "label": "Other Services",
+        "toSlide": 58,
+        "rid": "rId7"
+      }
+    ]
+  }
+}
